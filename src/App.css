@@ -1,0 +1,34 @@
+@import "tailwindcss";
+
+ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+@media (max-width: 889px) and (min-width: 768px) {
+
+  .principle-item-1,
+  .principle-item-2,
+  .principle-item-3 {
+    left: 30% !important;
+  }
+
+  .compass-wrapper {
+    left: -25% !important;
+    top: 1% !important;
+  }
+
+  .compass-title {
+    top: 10% !important;
+    left: 1% !important;
+  }
+
+  .compass-mask {
+    display: none !important;
+  }
+
+  .compass-hypen {
+    display: none !important;
+  }
+}

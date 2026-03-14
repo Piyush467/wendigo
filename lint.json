@@ -1,0 +1,11 @@
+﻿
+Oops! Something went wrong! :(
+
+ESLint couldn't find a configuration file. To set up a configuration file for this project, please run:
+
+    eslint --init
+
+ESLint looked for configuration files in C:\Users\bodep\Downloads\Brian-W-Damiani-main\dist\assets and its ancestors.
+
+If you think you already have a configuration file or if you need more help, please stop by the ESLint chat room: https://gitter.im/eslint/eslint
+

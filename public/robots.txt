@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+
+# Prevent indexing of the admin panel
+Disallow: /admin/
+Disallow: /admin/*
+
+Sitemap: https://yourhealthcarecio.com/sitemap.xml
